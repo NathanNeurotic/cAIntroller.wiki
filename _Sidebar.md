@@ -5,6 +5,7 @@
 - [Getting started](Getting-started)
 - [Downloads](Downloads)
 - [Installing the board firmware](Install-firmware)
+- [Fixed BlueRetro for the PS2](Fixed-BlueRetro)
 
 **Using it**
 

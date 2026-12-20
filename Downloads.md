@@ -14,6 +14,7 @@ Every merge to `main` builds cAIntroller from source on GitHub and replaces this
 | `caintroller.exe` | The program that agents and scripts use |
 | `AGENT-PROMPT.md` | The instructions to give your agent |
 | `firmware` folder, `install.py` | The board firmware, if you cannot [install it from your browser](Install-firmware) |
+| `blueretro` folder | Our [fixed BlueRetro](Fixed-BlueRetro) for the PS2 side, if the board has trouble reconnecting |
 | `watch.py` | Shows what the board is doing, for [troubleshooting](Troubleshooting) |
 | `docs` folder | These pages, for reading offline |
 
